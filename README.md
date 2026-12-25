@@ -27,7 +27,7 @@ Read RECIPE.md and set up these protections on my computer. Explain everything i
 
 - **Pre-clone trap scanner & "never-grab" Git quarantine (`injection-guard`):** Scans GitHub repos via read-only REST API before cloning and uses blobless `sparse-checkout` rules so hidden AI hooks and auto-run configs never materialize on disk -- even when an autonomous agent clones a repo in the background.
 - **Vault-backed `.env` & MCP secret migration:** Moves scattered plaintext API keys behind biometric/vault unlock so nothing sits in project folders waiting to be scraped.
-- **Zero-fatigue `PreToolUse` guard & MCP schema pinning:** Silently blocks credential-theft commands, `curl | sh` loaders, `.git/hooks` re-arming, and mutated MCP tool descriptions while letting normal coding run uninterrupted.
+- **Zero-fatigue `PreToolUse` guard & MCP schema pinning:** Silently blocks credential-theft commands, piped remote-script loaders, `.git/hooks` re-arming, and mutated MCP tool descriptions while letting normal coding run uninterrupted.
 - **Dual-layer canary tripwires:** Plants an off-box cloud Canarytoken decoy plus local zero-CPU FIFO honeypot files that `SIGKILL` any rogue process the instant it opens a bait file (0 bytes leaked).
 
 ## License
