@@ -31,9 +31,9 @@ Specifications, diagnostics, and user documentation MUST distinguish determinist
 
 ## Governance
 
-This constitution supersedes ad-hoc implementation shortcuts across all `specs/` artifacts and `RECIPE.md` updates. Amendments require:
+This constitution supersedes ad-hoc implementation shortcuts across `README.md` and all `specs/` artifacts. Amendments require:
 1. Updating `specs/constitution.md` with explicit rationale and semantic version increment (`MAJOR` for principle removals or incompatible redefinitions, `MINOR` for new principles or expanded constraints, `PATCH` for editorial clarifications).
-2. Re-verifying consistency across `RECIPE.md` and active `specs/` feature documents (`spec.md`, `plan.md`, `data-model.md`, `contracts/`, and `tasks.md`).
+2. Re-verifying consistency across `README.md` and active `specs/` feature documents (`spec.md`, `plan.md`, `data-model.md`, `contracts/`, `quickstart.md`, and `tasks.md`).
 3. Confirming zero personal or machine-specific identifiers appear in any tracked or staged file prior to commit.
 
 **Version**: 1.0.0 | **Ratified**: 2026-12-25 | **Last Amended**: 2026-12-25
