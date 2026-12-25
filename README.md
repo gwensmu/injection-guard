@@ -8,7 +8,7 @@ Built for anyone building with AI -- whether you're a software engineer or a des
 
 Running a stranger's security script or cloning a repo full of hidden `.claude/` / `.vscode/` configs from GitHub is the exact habit AI supply-chain worms exploit.
 
-This repository intentionally contains **zero executable code and zero hidden config files** -- only `[RECIPE.md](RECIPE.md)` and `[LICENSE](LICENSE)`. Your own AI reads the specification, adapts it to your OS and password manager (1Password, Bitwarden, Apple Keychain, `pass`, `age`, etc.), runs a 7-part local test suite, backs up your settings, and sets it up transparently on your machine.
+This repository intentionally contains **zero executable code and zero hidden config files** -- only `[RECIPE.md](RECIPE.md)`, the structured specification under `[specs/](specs/)`, and `[LICENSE](LICENSE)`. Your own AI reads the specification, adapts it to your OS and password manager (1Password, Bitwarden, Apple Keychain, `pass`, `age`, etc.), runs a 7-part local test suite, backs up your settings, and sets it up transparently on your machine.
 
 ## Quick Start
 
