@@ -59,7 +59,7 @@ flowchart TD
 
     subgraph Boundary1["Layer 1: Pre-Clone & Never-Grab Git Boundary"]
         SCAN["Read-Only API Pre-Scan (No Write Tokens, ANSI-Stripped)"]
-        CLONE["Blobless No-Checkout Clone + 34 Case-Insensitive Sparse-Checkout Exclusions"]
+        CLONE["Blobless No-Checkout Clone + 35 Case-Insensitive Sparse-Checkout Exclusions"]
         GITLOCK["Local .git/config Locks (hooksPath=/dev/null, fsmonitor=false, symlinks=false)"]
     end
 
@@ -105,7 +105,7 @@ flowchart TD
 
 *GATE: Passed prior to Phase 0 research and re-verified after Phase 1 design.*
 
-- **I. Structural Quarantine Over Prompt Fatigue — PASS**: `injection-guard clone` excludes 34 agent/IDE config directories and instruction files via case-insensitive `sparse-checkout --no-cone` instead of blocking benign repos; `agent-pretool-guard` hard-denies pure credential-theft/loader/hook-rearming commands and reserves `force_ask` strictly for persistence and global hook/shell configuration edits.
+- **I. Structural Quarantine Over Prompt Fatigue — PASS**: `injection-guard clone` excludes 35 agent/IDE/runtime config directories and instruction files (including committed `.terraform/`) via case-insensitive `sparse-checkout --no-cone` instead of blocking benign repos; `agent-pretool-guard` hard-denies pure credential-theft/loader/hook-rearming commands and reserves `force_ask` strictly for persistence and global hook/shell configuration edits.
 - **II. Zero Plaintext Secrets at Rest or in Transcripts — PASS**: `migrate-to-vault` defaults to `--plan` (paths + key names only), pipes secrets exclusively over `stdin`, enforces SHA-256 round-trip equality before cleanup, delivers tokens via child-process memory / lazy stdio-HTTP MCP bridges, and vaults canary management URLs while zeroing + unlinking local copies.
 - **III. Human-Accessible Onboarding for All AI Builders — PASS**: `README.md` and `quickstart.md` separate plain-English human onboarding (3 preference choices, zero manual dotfile editing) from agent implementation internals.
 - **IV. Backup-First & Pre-Rollout Behavioral Verification — PASS**: Phase 1–6 tasks build and execute all automated acceptance tests in temporary directories before Phase 7 backup-first dotfile/hook installation, preserving existing user hooks and per-project settings.

@@ -73,6 +73,6 @@ Configuration and runtime state for local FIFO honeypots and off-machine cloud C
 
 ## State Transitions
 
-- **Repository Quarantine Lifecycle**: `Remote Untrusted` $\xrightarrow{\text{scan == CRITICAL}}$ `Aborted (Logged)` | `Remote Untrusted` $\xrightarrow{\text{scan} \le \text{HIGH or 404/429}}$ `Quarantined Clone (hooks disabled + 34 sparse exclusions)` $\xrightarrow{\text{explicit user unshield}}$ `Unshielded Trusted Repo`.
+- **Repository Quarantine Lifecycle**: `Remote Untrusted` $\xrightarrow{\text{scan == CRITICAL}}$ `Aborted (Logged)` | `Remote Untrusted` $\xrightarrow{\text{scan} \le \text{HIGH or 404/429}}$ `Quarantined Clone (hooks disabled + 35 sparse exclusions)` $\xrightarrow{\text{explicit user unshield}}$ `Unshielded Trusted Repo`.
 - **FIFO Honeypot Lifecycle**: `Armed (blocked in kernel O_WRONLY, 0% CPU)` $\xrightarrow{\text{rogue open(O_RDONLY)}}$ `Reader Frozen (0 bytes read)` $\xrightarrow{\text{inode PID lookup + ancestry filter}}$ `SIGKILL Sent + ALERT Logged` $\xrightarrow{\text{close wfd + 50ms settle}}$ `Armed`.
 - **Secret File Lifecycle**: `Plaintext Discovered (--plan)` $\xrightarrow{\text{stdin vault write}}$ `Vault Item Created` $\xrightarrow{\text{SHA-256 readback match}}$ `Replaced by Vault Template & Plaintext Securely Removed`.
